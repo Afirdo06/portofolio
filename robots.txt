@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afirdo06.github.io/portofolio/sitemap.xml
